@@ -7,9 +7,9 @@
 cask "navibeat-linux" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "1.0.112"
-  sha256 arm64_linux:  "b45f97293cd5519a7724977dd3d143b57383ea25b694cf96a115896c8882051a",
-         x86_64_linux: "09622f795de727902427d84da88afaf6755fa8f72d6c7ac1bbfbf717c55e5fb8"
+  version "1.0.113"
+  sha256 arm64_linux:  "0a938a329833f81954e5b164e3215546b772724ae85e144526a1b4722eaf47e9",
+         x86_64_linux: "69a92fd34334abac1df3f9ea233c10872a5dc8f2d08ae423b7245adb2d8b1a69"
 
   # Why the full image and not the `-slim` one beside it: slim leaves out the
   # bundled libVLC and plays through the system's, which Homebrew cannot supply
